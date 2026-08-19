@@ -1,0 +1,131 @@
+:root {
+    --cor-primaria: #0779f3;
+    --corprimaria-escura: #11589e;
+    --cor-destaque: #ecb307;
+    --cor-fundo: #ffffff;
+    --cor-branco: #ffffff;
+    --cor-borda: #b1bdc9;
+    --color-texto: #080808;
+    --sombra-padrao: #00000029;
+    --raio-borda: 14px;
+    --largura-maxima: 1100px;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-texto);
+    background-color: var(--cor-fundo);
+    line-height: 1.6;
+    min-height: 100vh;
+
+}
+
+header {
+    background:linear-gradient(180deg, var(--cor-primaria), var(--corprimaria-escura));
+    color: var(--cor-branco);
+    padding: 50px 20px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18);
+
+};
+
+header h1 {
+    
+    font-size: 2.6rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+header {
+     font-size: 1.1rem;
+     opacity: 0.9;
+    margin-bottom: 25px;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--cor-branco);
+    padding: 10px 18px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: var(--cor-branco);
+    color: var(--cor-primaria)
+}
+
+main{
+    max-width: var(--largura-maxima);
+    margin: 40px auto;
+    padding: 0 20px;
+
+}
+
+section{
+    background-color: var(--cor-branco);
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: var(--raio-borda);
+    box-shadow: var(--sombra-padrao);
+    border: 1px solid rgba(0,0,0,0.04);
+
+}
+
+selection h2 {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+
+
+}
+
+#sobre img {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border: 3px solid var(--cor-primaria)
+}
+
+#sobre p{
+    max-width: 800px;
+    color: var(--color-texto);
+}
+
+habilidade ul{
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(1450px, 1fr));
+    gap: 12px;
+}
+
+#habilidades{
+    background-color: #b1bdc9;
+    color: var(--cor-primaria);
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    border-left: 4px solid var(--cor-destaque);
+}
